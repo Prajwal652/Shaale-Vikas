@@ -1,0 +1,24 @@
+.gradle/
+.idea/
+.kotlin/
+build/
+app/build/
+local.properties
+*.iml
+
+# Android/Gradle generated files
+captures/
+*.apk
+*.ap_
+*.aab
+*.dex
+*.class
+
+# Local signing and secrets
+*.jks
+*.keystore
+secrets.properties
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
